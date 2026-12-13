@@ -103,7 +103,7 @@ Example:
 ### Step 1: Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/vj-tenarai/ecommerce-microservices-poc.git
 cd ecommerce-microservices-poc
 ```
 
