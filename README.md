@@ -45,8 +45,6 @@ Eureka maintains the registered service instances.
 OpenFeign is used by Order Service to communicate
 with Customer and Product Services.
 
-See `docs/architecture.md` for the architecture diagram.
-
 ## 4. Database Configuration
 
 The application uses PostgreSQL with separate databases
@@ -222,8 +220,6 @@ ecommerce-microservices-poc/
 ├── api-gateway/
 ├── database/
 │   └── database.sql
-├── docs/
-│   └── architecture.md
 ├── postman/
 │   └── ecommerce-api-collection.json
 ├── README.md
@@ -234,3 +230,5 @@ ecommerce-microservices-poc/
 
 Developed as a Java Spring Boot Microservices
 learning and demonstration project.
+
+Author: Vishnu Jayan
