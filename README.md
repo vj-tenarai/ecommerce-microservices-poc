@@ -195,7 +195,7 @@ Example endpoints:
 - Order: `/api/orders`
 
 Refer to the Postman collection in the `postman`
-folder, if included in the repository.
+folder.
 
 ## 8. Key Concepts Demonstrated
 
